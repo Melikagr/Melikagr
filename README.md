@@ -22,4 +22,15 @@
 </details>
 🧰 Tech Stack
 
-<p> <br> <img src="https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/pandas-Data%20wrangling-150458?logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/NumPy-Arrays-013243?logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/matplotlib-Plotting-11557c?logo=matplotlib&logoColor=white" /> <img src="https://img.shields.io/badge/BioPython-Seq%20utils-2C5BB4?logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Git-Commit%20discipline-F05032?logo=git&logoColor=white" /> </p>
+<p>
+<img src="https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/pandas-Data%20wrangling-150458?logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-Arrays-013243?logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/matplotlib-Plotting-11557c?logo=matplotlib&logoColor=white" />
+<img src="https://img.shields.io/badge/seaborn-Statistical%20plots-4C72B0?logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/BioPython-Seq%20utils-2C5BB4?logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/R-Data%20analysis-276DC3?logo=r&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-Commit%20discipline-F05032?logo=git&logoColor=white" />
+</p>
+
